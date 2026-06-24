@@ -1,0 +1,15 @@
+[submodule "Jetson"]
+	path = Jetson
+	url = https://github.com/Az9ze2/JetsonVision
+[submodule "Pi5_1"]
+	path = Pi5_1
+	url = https://github.com/Az9ze2/RaspiReceive
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/sainam17/baymax-face-ui
+[submodule "AI_server"]
+	path = AI_server
+	url = https://github.com/Az9ze2/capstone_server
+[submodule "Database"]
+	path = Database
+	url = https://github.com/axnfxtna/walle_final_docker_component
